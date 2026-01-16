@@ -1,0 +1,20 @@
+{
+  "name": "job-manager-plugin",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "wp-scripts start",
+    "build": "wp-scripts build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@wordpress/api-fetch": "^7.37.0",
+    "@wordpress/element": "^6.37.0",
+    "@wordpress/scripts": "^31.2.0",
+    "install": "^0.13.0"
+  }
+}
